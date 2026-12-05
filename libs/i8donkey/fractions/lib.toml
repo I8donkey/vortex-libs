@@ -1,0 +1,7 @@
+Name = "Fractions"
+Author = "i8donkey"
+Version = "v1.0.0"
+Description = "A single-file exact rational number library for the Vortex scripting language. Implemented on `long`, with automatic reduction."
+Link = "https://www.github.com/i8donkey/vortex-lib-fractions.git"
+License = "GNU Lesser General Public License v3.0"
+Dependencies = []
